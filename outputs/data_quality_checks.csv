@@ -1,0 +1,12 @@
+check,rows_found
+Delivered orders with zero or negative GMV,0
+Delivered orders with no delivery time,0
+"Orders from unknown customers, stores or riders",0
+Orders placed before the customer signed up,0
+Night orders before launch,0
+Night orders from stores not open at night,0
+"Orders in the closed hours, 04:00 to 06:00",0
+Refunds larger than the order,0
+Customers in both experiment groups,0
+Night orders charged the wrong fee for their group,0
+Store-nights with no orders,0

@@ -1,0 +1,7 @@
+issue,raw_rows_affected,what_we_found,fix,before,after
+Duplicate orders,3702,"Only 1,133 are exact copies. 1,022 differ in city spelling and 1,547 were logged once by the app (IST) and once by legacy_pos (UTC).","Kept one row per order_id after fixing city and time. SELECT DISTINCT would have left 2,569 copies in.","340,249 rows","336,547 rows"
+UTC and IST mixed,102224,Every legacy_pos row is in UTC (ends in Z). App rows are in IST.,"Added 5 h 30 min to UTC rows. Proof: 1,547 of 1,547 orders logged by both systems match to the second after the shift.",2 time formats,1 (IST)
+City spellings,102359,"13 spellings of 4 cities, including 20,665 rows with a trailing space.","Trimmed, lower-cased and mapped to 4 names. Rows that disagree with the store, rider or customer city afterwards: 0.",13 names,4 names
+Refunds as negative rows,10128,"10,005 refunds after removing duplicates. Each is stamped exactly 6 hours after its order.","Moved to a refund column on the parent order (all matched, 0 orphans). By its own time, 0 of 1,357 night-order refunds would count as night.","10,128 negative rows",0
+Test orders,917,"Customer C_TEST_QA, order ids starting with T, GMV of Rs 1.",Removed. That is 900 separate test orders once duplicates are out.,917 rows,0
+Cancelled orders,8793,"Not on the brief's list. They never arrived, and the questions ask for delivered orders.","Removed. That is 8,661 separate orders once duplicates and tests are out.","8,793 rows",0

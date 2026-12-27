@@ -1,0 +1,3 @@
+part_of_day,orders,gmv,discount,goods_margin,delivery_fee,net_revenue,rider_cost,packaging_cost,margin_before_store,store_cost,contribution_margin,total_margin,refund_gmv
+Day,144383,575.300771,11.726497,123.98634,15.0,138.98634,34.812062,7.0,97.174278,0.0,97.174278,14030313.7592,10.415234
+Night,29343,475.075972,10.840028,102.131908,11.577719,113.709627,58.0,7.0,48.709627,70.231401,-21.521775,-631513.4296,12.916139

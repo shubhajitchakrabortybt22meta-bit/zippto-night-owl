@@ -1,0 +1,7 @@
+version,delivered_orders,night_orders,night_share_pct,night_margin_per_order,night_refund_rate_pct
+All fixes on,316981,29343,16.890391,-21.521775,2.718752
+Skip the UTC to IST fix,316981,23837,13.734551,-34.189372,2.659218
+Skip removing duplicates,320566,29693,16.898964,-20.671979,2.74932
+Remove exact copies only,319475,29576,16.891402,-20.960153,2.734039
+Keep test orders,317851,29422,16.891915,-21.613221,2.718737
+Use the refund's own time,316981,29343,16.890391,-21.521775,3.709518

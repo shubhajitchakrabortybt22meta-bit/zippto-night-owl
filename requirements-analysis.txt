@@ -1,0 +1,6 @@
+-r requirements.txt
+statsmodels==0.15.0
+matplotlib==3.11.2
+nbformat
+nbclient
+ipykernel

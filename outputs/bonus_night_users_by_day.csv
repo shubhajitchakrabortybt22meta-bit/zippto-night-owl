@@ -1,0 +1,3 @@
+customer_type,customers,day_orders_before_launch,day_orders_after_launch,night_orders_after_launch
+Never ordered at night,33032,3.399128,3.437303,0.0
+Ordered at night,8968,3.453947,3.439117,3.271967

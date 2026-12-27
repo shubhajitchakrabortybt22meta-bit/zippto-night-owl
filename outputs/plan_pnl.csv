@@ -1,0 +1,21 @@
+plan,stores,orders,pnl,per_order,orders_per_store_night,low,high,view
+"Today: half free, 16 stores",16,29343.0,-631513.43,-21.52,32.75,,,As per cost sheet
+"Everyone pays Rs 25, 16 stores",16,27308.96,-368028.92,-13.48,30.48,-424294.37,-311982.08,As per cost sheet
+"Everyone pays, close Gurugram and Hyderabad nights, 8 stores",8,17772.87,69344.46,3.9,39.67,25202.09,113703.54,As per cost sheet
+"Now: everyone pays, 2 stores each in Gurugram and Hyderabad, 12 stores",12,27308.96,147171.08,5.39,40.64,90405.17,207890.52,As per cost sheet
+"Then: also 3 stores each in Bengaluru and Mumbai, 10 stores",10,27308.96,404771.08,14.82,48.77,350801.47,461879.96,As per cost sheet
+"Today: half free, 16 stores",16,29343.0,-714893.05,-24.36,32.75,,,Refunds: goods come back
+"Everyone pays Rs 25, 16 stores",16,27308.96,-445628.71,-16.32,30.48,-499737.56,-391534.36,Refunds: goods come back
+"Everyone pays, close Gurugram and Hyderabad nights, 8 stores",8,17772.87,18841.95,1.06,39.67,-23666.89,61688.65,Refunds: goods come back
+"Now: everyone pays, 2 stores each in Gurugram and Hyderabad, 12 stores",12,27308.96,69571.29,2.55,40.64,15512.43,128277.17,Refunds: goods come back
+"Then: also 3 stores each in Bengaluru and Mumbai, 10 stores",10,27308.96,327171.29,11.98,48.77,275546.32,381521.68,Refunds: goods come back
+"Today: half free, 16 stores",16,29343.0,-1010511.71,-34.44,32.75,,,Refunds: goods are lost
+"Everyone pays Rs 25, 16 stores",16,27308.96,-720755.27,-26.39,30.48,-768962.11,-674010.9,Refunds: goods are lost
+"Everyone pays, close Gurugram and Hyderabad nights, 8 stores",8,17772.87,-160212.42,-9.01,39.67,-197030.91,-123371.14,Refunds: goods are lost
+"Now: everyone pays, 2 stores each in Gurugram and Hyderabad, 12 stores",12,27308.96,-205555.27,-7.53,40.64,-252351.98,-154929.92,Refunds: goods are lost
+"Then: also 3 stores each in Bengaluru and Mumbai, 10 stores",10,27308.96,52044.73,1.91,48.77,6863.57,98644.7,Refunds: goods are lost
+"Today: half free, 16 stores",16,29343.0,-631513.43,-21.52,32.75,,,Fewer stores lose 15% of orders
+"Everyone pays Rs 25, 16 stores",16,27308.96,-368028.92,-13.48,30.48,-424294.37,-311982.08,Fewer stores lose 15% of orders
+"Everyone pays, close Gurugram and Hyderabad nights, 8 stores",8,17772.87,69344.46,3.9,39.67,25202.09,113703.54,Fewer stores lose 15% of orders
+"Now: everyone pays, 2 stores each in Gurugram and Hyderabad, 12 stores",12,25878.55,58217.09,2.25,38.51,4672.64,115300.49,Fewer stores lose 15% of orders
+"Then: also 3 stores each in Bengaluru and Mumbai, 10 stores",10,23212.62,150855.42,6.5,41.45,104981.25,199397.96,Fewer stores lose 15% of orders

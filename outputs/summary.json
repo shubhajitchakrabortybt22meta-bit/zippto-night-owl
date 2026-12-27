@@ -1,0 +1,78 @@
+{
+  "split": {
+    "n_free": 21098,
+    "n_control": 20902,
+    "split_p": 0.33887923920748797,
+    "city_p": 0.4924894781041237
+  },
+  "holm_adjusted_p": {
+    "Conversion: customers with 1+ night order": 0.7545560636609073,
+    "Frequency: night orders per assigned customer": 4.982925147953502e-10,
+    "AOV of night orders": 0.7545560636609073,
+    "Night margin per assigned customer, before store cost": 2.201113574561448e-47
+  },
+  "night_on_time_by_group": {
+    "free_delivery": 80.36054335406881,
+    "control": 80.2560894841416
+  },
+  "adjusted": {
+    "lift_pct": 14.911767178080321,
+    "lift_low": 10.351422194283984,
+    "lift_high": 19.47211216187666
+  },
+  "permutation_p": 0.0001999600079984003,
+  "novelty": {
+    "weekly_change_pct": -3.6256968568377346,
+    "low": -4.588751771766142,
+    "high": -2.652921130302832,
+    "p_value": 5.712181515230688e-13,
+    "control_trend_pct": 0.5756647777822588,
+    "control_trend_p": 0.12033169586477584
+  },
+  "first_two_weeks": {
+    "lift_pct": 31.895009905407168,
+    "lift_low": 24.50258763941118,
+    "lift_high": 39.72636206029081,
+    "lift_p": 5.108796142993319e-21
+  },
+  "last_four_weeks": {
+    "lift_pct": 7.459495589923448,
+    "lift_low": 2.384491491464269,
+    "lift_high": 12.786057968588803,
+    "lift_p": 0.0035608357264863937
+  },
+  "last_two_weeks": {
+    "lift_pct": 3.6650202281824695,
+    "lift_low": -2.235519361551519,
+    "lift_high": 9.921684733863945,
+    "lift_p": 0.2286586897897156
+  },
+  "payback": {
+    "margin_per_free_order": 37.25838391519614,
+    "margin_per_paid_order": 61.985281492383535,
+    "breakeven_lift_pct": 66.36599599560817,
+    "extra_orders": 2037.5746818486277,
+    "fee_waived": 393850.0,
+    "cost_per_extra_order": 193.29352858010202,
+    "net_cost": -263247.9042148693,
+    "net_cost_low": -298651.645968396,
+    "net_cost_high": -227844.1624613426
+  },
+  "day_halo": {
+    "diff": -0.05300561140506792,
+    "ci_low": -0.11407329004462062,
+    "ci_high": 0.008062067234484785,
+    "p_value": 0.08889780166648434
+  },
+  "forecast": {
+    "level": 1700.9136624575187,
+    "lift0": 0.3167026810270965,
+    "fade": 0.2773483663777702,
+    "noise": 1.4539385847797062
+  },
+  "weekday_p": 0.23232381525619508,
+  "plan": {
+    "must_keep_to_beat_closing_pct": 86.8763690350774,
+    "must_keep_to_stay_above_zero_pct": 75.18305632779753
+  }
+}

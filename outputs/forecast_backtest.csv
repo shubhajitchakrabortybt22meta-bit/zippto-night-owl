@@ -1,0 +1,21 @@
+last_week_seen,weeks_ahead,method,error_pct,bias_pct
+11,4,Two-group model,1.977151,-0.820205
+11,4,Repeat last week,6.027129,6.027129
+11,4,Average so far,7.239081,7.239081
+11,4,Straight-line trend,2.908684,-0.347271
+12,4,Two-group model,2.397328,-2.382283
+12,4,Repeat last week,0.896359,-0.280112
+12,4,Average so far,5.483193,5.483193
+12,4,Straight-line trend,7.211485,-7.211485
+13,3,Two-group model,3.178099,-3.178099
+13,3,Repeat last week,1.191584,-1.191584
+13,3,Average so far,3.896853,3.896853
+13,3,Straight-line trend,7.520015,-7.520015
+14,2,Two-group model,1.815039,-1.815039
+14,2,Repeat last week,2.378607,2.378607
+14,2,Average so far,4.330284,4.330284
+14,2,Straight-line trend,3.58366,-3.58366
+15,1,Two-group model,1.381552,-1.381552
+15,1,Repeat last week,0.819672,0.819672
+15,1,Average so far,4.195268,4.195268
+15,1,Straight-line trend,2.459016,-2.459016

@@ -1,0 +1,6 @@
+step,rows_left,change
+Raw rows,340249,
+Remove duplicate copies,336547,-3702
+Remove test orders,335647,-900
+Move refund rows to a column,325642,-10005
+Remove cancelled orders,316981,-8661

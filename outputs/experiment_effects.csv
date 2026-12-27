@@ -1,0 +1,10 @@
+metric,unit,free,control,diff,ci_low,ci_high,p_value,lift_pct,lift_low,lift_high,lift_p
+Conversion: customers with 1+ night order,share,0.215281,0.21175,0.003531,-0.004307,0.011369,0.377278,1.667531,-1.997374,5.469488,0.377306
+Customers with 2+ night orders,share,0.189686,0.176299,0.013387,0.005993,0.020782,0.000388,7.593528,3.327761,12.035402,0.000391
+Frequency: night orders per assigned customer,orders,0.746706,0.650129,0.096577,0.06696,0.126193,0.0,14.854998,10.088366,19.828016,0.0
+AOV of night orders,Rs,475.535941,474.542722,0.993219,-4.206337,6.192774,0.708113,0.2093,,,
+"Margin per night order, before store cost",Rs,37.258384,61.985281,-24.726898,-25.868031,-23.585764,0.0,-39.891563,,,
+"Margin per night order, after store cost",Rs,-32.913669,-8.314923,-24.598747,-26.169334,-23.028159,0.0,295.838547,,,
+"Night margin per assigned customer, before store cost",Rs,27.821053,40.29844,-12.477387,-14.155448,-10.799325,0.0,-30.962456,-34.280569,-27.476815,0.0
+Day orders per assigned customer,orders,3.453929,3.421299,0.03263,-0.025978,0.091237,0.27517,0.953728,-0.752647,2.689441,0.275122
+"Day + night margin per assigned customer, before store cost",Rs,364.370626,371.835655,-7.46503,-13.772105,-1.157954,0.020353,-2.007615,-3.672641,-0.31381,0.020372
