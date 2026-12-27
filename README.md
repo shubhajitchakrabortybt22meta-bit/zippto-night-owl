@@ -3,7 +3,7 @@
 Do midnight grocery orders pay, and does free delivery build a habit?
 My entry for India AI Open, Round 2, Data Analyst (Build).
 
-**Live dashboard:** ADD_DASHBOARD_LINK_HERE
+**Live dashboard:** https://zippto-night-owlgit-b7zdeusye97rmemwb3kxsf.streamlit.app/
 
 **Report:** [Zippto_Night_Owl_Report.pdf](report/Zippto_Night_Owl_Report.pdf)
 **CFO memo, 1 page:** [CFO_Memo.pdf](report/CFO_Memo.pdf)
